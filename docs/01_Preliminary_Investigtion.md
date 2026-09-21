@@ -56,4 +56,4 @@ Donor Questionnaire.
 Observation of Two Emergency Request Handling Instances.
 Physical Donor Register and Stock Ledger.
 Conclusion
-The study of the existing blood bank system identified key problems: slow manual donor search, delayed emergency response, absence of eligibility reminders, and non-real-time stock tracking. Based on these findings, the proposed Blood Bank Management System introduces a digital donor database, instant matching, automated reminders, and real-time stock tracking to improve emergency response and donor engagement.
+The study of the existing blood bank system identified key problems: slow manual donor search, delayed emergency response, absence of eligibility reminders, and non-real-time stock tracking. Based on these findings, the proposed Blood Bank Management System introduces a digital donor database, instant matching, automated reminders, and real-time stock tracking to improve emergency response and donor engagement.exit
